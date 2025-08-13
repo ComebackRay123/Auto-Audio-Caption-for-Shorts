@@ -1,0 +1,1 @@
+"""UI widgets package for Video Editor Pro."""

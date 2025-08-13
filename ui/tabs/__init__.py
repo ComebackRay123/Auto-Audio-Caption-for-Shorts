@@ -1,0 +1,1 @@
+"""UI tabs package for Video Editor Pro."""

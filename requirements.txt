@@ -1,0 +1,30 @@
+# Enhanced Video Editor Pro - Requirements
+# Installation: pip install -r requirements.txt
+
+# Core video processing
+moviepy>=1.0.3
+numpy>=1.21.0
+
+# UI Framework
+PyQt6>=6.5.0
+
+# AI Services
+openai>=1.0.0
+deepgram-sdk>=3.0.0
+
+# Image processing
+Pillow>=9.0.0
+
+# System utilities
+psutil>=5.9.0
+
+# Audio processing (moviepy dependency)
+imageio-ffmpeg>=0.4.7
+
+# Optional: For better performance
+# opencv-python>=4.8.0  # Alternative video backend
+
+# Development dependencies (optional)
+# pytest>=7.0.0
+# black>=22.0.0
+# flake8>=5.0.0

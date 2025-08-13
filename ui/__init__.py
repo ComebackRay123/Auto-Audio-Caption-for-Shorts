@@ -1,0 +1,1 @@
+"""User interface package for Video Editor Pro."""

@@ -1,0 +1,1 @@
+"""Configuration management package for Video Editor Pro."""
